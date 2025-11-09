@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container{
+    width: 100%;
+    height: 100vh;
+    background-color: lavender;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px;
+}
+
+.head1{
+    margin-top: 20px;
+}
+
+.para{
+    margin-top: 5px;
+    text-align: center;
+    /* background-color: aqua; */
+}
+
+.img-cont{
+    width: 100%;
+    height: 200px;
+    background-color: bisque;
+    background-image: url("images/image.png");
+    background-size: cover;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.btnDiv{
+    width: 100%;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn{
+    width: 33%;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    /* background-color: palevioletred; */
+    background-color: #AD5276   ;
+    color: white;
+    font-weight: bold;
+}
+
+.btn:focus{
+    border:none;
+}
+
+.btn-2{
+    background-color: #E8CED9;
+    color: black;
+}
+
+.paraDiv{
+    background-color: #E8CED9;
+    padding: 15px;
+    height: 230px;
+    border-radius: 4px;
+}
+
+.aboutPara, .timeToVisit, .attractions{
+    text-align: justify;
+}
+
+.timeToVisit, .attractions{
+    display: none;
+}
+
+@media (min-width: 1024px) {
+ 
+    .lapView{
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .main-container{
+        width: 25%;
+        height: 90%;
+    }
+}
